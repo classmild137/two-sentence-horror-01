@@ -39,6 +39,7 @@ def main():
     # trailing newline, so the story itself stays at most 279 chars.
     assert 1 <= len(STORY) <= 279, "entry story outside 1-279 chars"
     assert STORY.strip(), "entry story must not be blank"
+    assert STORY == STORY.strip(), "entry story must not start or end with whitespace"
     # Exactly two sentences: two sentence-terminating marks, the
     # second at the end.
     assert STORY.count(".") == 2, "entry must be exactly two sentences"
